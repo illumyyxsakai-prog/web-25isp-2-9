@@ -1,0 +1,35 @@
+.container {
+    width: 1200px ;
+    height: 700px ;
+    margin: 0 auto;
+    background-color: hsl(199, 100%, 24%);
+}
+.container p{
+    color: rgb(0, 53, 167);
+    font-size: 48px ;
+
+}
+.container img{
+    width: 500x;
+    height: 410px;
+    background-repeat: no-repeat;
+}
+.container a{
+    color: black;
+    text-decoration: none;
+    font-size: 32px ;
+    background-color: rgb(151, 110, 83);
+}
+.background {
+    width: 1200px;
+    height: 700px ;
+    margin: 0 auto;
+    background-image: url('/images\ \(3\).jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.background p{
+    color: rgb(192, 102, 0);
+    font-size: 48px ;
+}
