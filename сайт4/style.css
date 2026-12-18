@@ -1,0 +1,417 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page_1 {
+    width: 1920px;
+    height: 1080px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    width: 100%;
+    height: 16%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav {
+    width: 70%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.title_green_page_1 {
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+    color: rgba(1, 153, 109, 1);
+}
+nav ul {
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+.sign_in_page_1 {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.button_start_page_1 {
+    width: 17%;
+    height: 40%;
+    font-size: 18px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    background-color: rgba(1, 153, 109, 1);
+}
+.main_page_1 {
+    width: 1920px;
+    height: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content_page_1 {
+    width: 70%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+.title_page_1 {
+    font-size: 80px;
+    font-weight: bold;
+    line-height: 1.1;
+    color: rgba(1, 153, 109, 1);
+    width: 60%;
+}
+.emptiness_page_1 {
+    height: 30px;
+    width: 100%;
+}
+.text_page_1 {
+    font-size: 22px;
+    line-height: 1.5;
+    color: black;
+    width: 50%;
+}
+.button_find_page_1 {
+    width: 30%;
+    height: 60px;
+    font-size: 18px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    background-color: rgba(1, 153, 109, 1);
+}
+.image_page_1 {
+    width: 1920px;
+    height: 900px;
+    background-image: url("sec1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+.page_2 {
+    width: 1920px;
+    height: 1300px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.emptiness_top_page_2 {
+    height: 100px;
+    width: 100%;
+}
+.emptiness_middle_page_2 {
+    height: 80px;
+    width: 100%;
+}
+.emptiness_bottom_page_2 {
+    height: 100px;
+    width: 100%;
+}
+.top_block_page_2 {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+}
+.title_block_page_2 {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+.subtitle_page_2 {
+    font-size: 20px;
+    color: black;
+}
+.title_page_2 {
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: rgba(1, 153, 109, 1);
+}
+.description_page_2 {
+    width: 45%;
+    font-size: 18px;
+    line-height: 1.5;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.steps_page_2 {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    align-items: flex-start;
+}
+.step_page_2 {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.emptiness_top_step_2 {
+    height: 150px;
+    width: 100%;
+}
+.emptiness_page_2 {
+    height: 30px;
+    width: 100%;
+}
+.step_header_page_2 {
+    display: flex;
+    align-items: flex-end;
+}
+.number_page_2 {
+    font-size: 100px;
+    font-weight: bold;
+    color: rgba(1, 153, 109, 0.2);
+}
+.step_name_page_2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+.step_description_page_2 {
+    font-size: 16px;
+    line-height: 1.5;
+    color: black;
+}
+.step_photo_page_2 {
+    width: 100%;
+    height: 400px;
+}
+.step_photo_page_2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+.page_3 {
+    width: 1920px;
+    height: 900px;
+    background-color: rgba(36, 88, 82, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content_block_page_3 {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.text_block_page_3 {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+.title_page_3 {
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: white;
+}
+.emptiness_page_3 {
+    height: 30px;
+    width: 100%;
+}
+.subtitle_page_3 {
+    font-size: 18px;
+    line-height: 1.5;
+    color: white;
+}
+.button_page_3 {
+    width: 40%;
+    height: 50px;
+    font-size: 16px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    background-color: rgba(1, 153, 109, 1);
+    align-self: flex-start;
+}
+.video_block_page_3 {
+    width: 55%;
+    height: 400px;
+    border-radius: 20px;
+    background-image: url("Video.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+.page_4 {
+    width: 1920px;
+    height: 1080px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content_block_page_4 {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.image_block_page_4 {
+    width: 50%;
+    height: 600px;
+}
+.main_image_page_4 {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(1, 153, 109, 0.2);
+    background-image: url("girl.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+.card_page_4 {
+    width: 35%;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.card_title_page_4 {
+    font-size: 14px;
+    color: black;
+}
+.card_avatar_page_4 {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(1, 153, 109, 0.2);
+    background-image: url("girl.png");
+    background-size: cover;
+    background-position: center;
+}
+.card_name_page_4 {
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+}
+.emptiness_small_page_4 {
+    height: 10px;
+    width: 100%;
+}
+.card_subtitle_page_4 {
+    font-size: 14px;
+    font-weight: bold;
+    color: black;
+}
+.card_items_page_4 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.card_item_page_4 {
+    font-size: 12px;
+    color: black;
+}
+.text_block_page_4 {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+.subtitle_page_4 {
+    font-size: 16px;
+    color: black;
+}
+.emptiness_page_4 {
+    height: 30px;
+    width: 100%;
+}
+.title_page_4 {
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: rgba(1, 153, 109, 1);
+}
+.description_page_4 {
+    font-size: 16px;
+    line-height: 1.5;
+    color: black;
+}
+.button_page_4 {
+    width: 30%;
+    height: 50px;
+    font-size: 16px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    background-color: rgba(1, 153, 109, 1);
+    align-self: flex-start;
+}
+
+
+
+.page_5 {
+    width: 1920px;
+    height: 400px;
+    background-color: rgba(36, 88, 82, 1);
+    display: flex;
+    align-items: center;
+}
+.footer_content_page_5 {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer_logo_page_5 {
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+.emptiness_page_5 {
+    height: 30px;
+    width: 100%;
+}
+.footer_nav_page_5 ul {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer_nav_page_5 ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
